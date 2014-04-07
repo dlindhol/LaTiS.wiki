@@ -1,0 +1,3 @@
+The goal is to build LaTiS on fundamental mathematical principles from [Category Theory] and [Lambda Calculus]. The Functions of the LaTiS data model seem related to _morphisms_ in category theory. The functional programming principles used in the LaTiS DSL can be related to ideas from Lambda Calculus. It strikes me that the three fundamental components of the LaTiS data model combined with the three basic constructs of lambda calculus will enable some really interesting abstract math.
+
+The LaTiS model syntax lends itself to algebraic manipulation.
