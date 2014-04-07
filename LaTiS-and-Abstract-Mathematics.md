@@ -7,7 +7,7 @@ As an example, consider two data sets: a time series of temperature and a time s
     time -> temperature
     time -> humidity
 
-We can treat each of these as a Variable (since a Function IS-A Variable) and combine them into a single Dataset as a Tuple:
+We can treat each of these as a LaTiS Variable (since a Function IS-A Variable) and combine them into a single Dataset as a Tuple:
 
     (time -> temperature, time -> humidity)
 
