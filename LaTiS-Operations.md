@@ -66,3 +66,8 @@ In the general case where the factor is not a suitable domain parameter (e.g. du
 
 ### Operations that _aggregate_ (merge) Datasets
 TODO
+
+
+### Function Evaluation
+
+Like other functions, LaTiS Functions support the notion of being _evaluated_. The argument (LaTiS Variable) of a Function evaluation must be the same type as the domain of the Function. The result of the evaluation has the type of the range and is equivalent to resampling the Function at the given domain value.
