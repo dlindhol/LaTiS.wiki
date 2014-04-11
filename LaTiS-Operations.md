@@ -2,7 +2,7 @@ There are a number of operations that can be performed on a LaTiS Dataset. The n
 
 ### Operations that only modify data values (without reducing the number of samples or modifying the Dataset model)
 
-**basic arithmetic** [LaTiS Arithmatic]
+**basic arithmetic** [[LaTiS Arithmetic]]
 
 **unit conversion** (e.g. inches to cm)
 
@@ -57,6 +57,11 @@ An implicit Index parameter may be substituted to preserve the Function.
 In the general case where the factor is not a suitable domain parameter (e.g. duplicate values), this will introduce a nested Function:
 
     i -> (t,a,b,c) factorOut(a) => a -> (i -> (t,b,c))
+
+**pivot**: Turn a set of Function samples into a Tuple with one element for each sample.
+
+    i -> a pivot => (a1, a2, a3,...)
+    x -> (y -> a) pivot(y) => x -> (a_y1, a_y2, a_y3,...)
 
 
 ### Operations that _aggregate_ (merge) Datasets
