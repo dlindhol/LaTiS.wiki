@@ -1,4 +1,4 @@
-The LaTiS data model is designed to capture the lowest common denominator of all datasets in terms of very general constructs: Scalar, Tuple, and Function. However, there are time that you want to apply higher level semantics to your dataset.
+The LaTiS data model is designed to capture the lowest common denominator of all datasets in terms of very general constructs: Scalar, Tuple, and Function. However, there are times that you want to apply higher level semantics to your dataset.
 
 The current LaTiS implementation provides a few specialized types of Scalar to meet common needs:
 
