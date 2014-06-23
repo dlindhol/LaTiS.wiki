@@ -18,7 +18,7 @@ There are rules such that arithmatic operations will be applied to range values 
 
 **Tuple (a,b,c)**: (a+x, b+y, c+z)  Error if each Tuple doesn't have the same number of elements.
 
-**Function d -> r**: d -> r+s  where other rules apply based on the type of the range r.
+**Function d -> r**: d -> r+(x,y,z)  where other rules apply based on the type of the range r.
 
 ### Rules for a Function x -> y as the second operand. Other rules apply recursively.
 
@@ -26,4 +26,4 @@ There are rules such that arithmatic operations will be applied to range values 
 
 **Tuple (a,b,c)**: x -> (a,b,c) + y
 
-**Function d -> r**: d -> r+y  If the domain set of the second Function is not the same as the first, the second Function will be _resampled_ onto the domain of the first.
+**Function d -> r**: d -> r+y  If the domain set of the second Function is not the same as the first, the second Function will be _resampled_ onto the domain of the first based on a _resampling strategy_.
