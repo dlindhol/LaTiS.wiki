@@ -1,8 +1,8 @@
-The LaTiS DSL is designed to directly support mathematical operations. If your Dataset contains a Function that represents a time series of temperatures in Celcius (ds: time -> temp), you can convert to Fahrenheit by applying the operation directly to the Dataset (ds) without having to dig into the internals of the Dataset. Because LaTiS Datasets are immutable, the result will be a new Dataset.
+The LaTiS DSL (Domain Specific Language) is designed to directly support mathematical operations. If your Dataset contains a Function that represents a time series of temperatures in Celcius (ds: time -> temp), you can convert to Fahrenheit by applying the operation directly to the Dataset (ds) without having to dig into the internals of the Dataset. Because LaTiS Datasets are immutable, the result will be a new Dataset.
 
     ds * 8/5 + 32
 
-There are rules such that such operations will be applied to range values leaving the domain values unchanged. The type of the first operand of a binary operations typically determines how it will be applied. Note that primitives can be implicitly converted to Scalar Variables. Arithmetic operations will result in numerical data values being represented as Reals (no Integer math, for now). Text Variables result in a NaN. Let's take addition as an example to demonstrate how each type (Scalar, Tuple, Function) handles binary operations with another type of LaTiS Variable.
+There are rules such that arithmatic operations will be applied to range values leaving the domain values unchanged. The type of the first operand of a binary operation typically determines how it will be applied. Note that primitives can be implicitly converted to Scalar Variables. Arithmetic operations will result in numerical data values being represented as Reals (no Integer math, for now). Text Variables result in a NaN. Let's take addition as an example to demonstrate how each type (Scalar, Tuple, Function) handles binary operations with another type of LaTiS Variable.
 
 ### Rules for a Scalar (s) as the second operand:
 
