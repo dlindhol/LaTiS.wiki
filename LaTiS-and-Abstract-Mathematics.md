@@ -1,6 +1,6 @@
-The goal is to build LaTiS on fundamental mathematical principles from [Category Theory] and [Lambda Calculus]. The Functions of the LaTiS data model seem related to _morphisms_ in category theory. The functional programming principles used in the LaTiS DSL can be related to ideas from Lambda Calculus. It strikes me that the three fundamental components of the LaTiS data model combined with the three basic constructs of lambda calculus will enable some really interesting abstract math.
+The goal is to build LaTiS on fundamental mathematical principles from [Category Theory](http://en.wikipedia.org/wiki/Category_theory) and [Lambda Calculus](http://en.wikipedia.org/wiki/Lambda_calculus). The Functions of the LaTiS data model are related to _morphisms_ in category theory. The [Functional Programming](http://en.wikipedia.org/wiki/Functional_programming) principles used in the LaTiS DSL can be related to ideas from Lambda Calculus. The three fundamental components of the LaTiS data model combined with the three basic constructs of lambda calculus should enable some really interesting abstract math.
 
-The LaTiS model syntax lends itself to algebraic manipulation.
+Until that goal is fully realized, the LaTiS model syntax currently lends itself to algebraic manipulation.
 
 As an example, consider two data sets: a time series of temperature and a time series of humidity:
 
