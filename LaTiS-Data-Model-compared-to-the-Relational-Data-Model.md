@@ -12,3 +12,7 @@ Relating this to the LaTiS data model, an _attribute_ (column) is a _Scalar_ and
 
 Note that the relational data model does not have a way to express that two of the attributes (temperature, humidity) are a function of another (time). (However, the presence of a database table index might be a good clue about which column(s) would represent the domain of a LaTiS Function.)
 
+Since we know that we have a time series of measurements, we know that "time" is the independent variable in this functional relationship. With the LaTiS algebra, we can "factor out" the time to get a dataset that has these added semantics built in:
+
+    time -> (temperature, humidity)
+
